@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="segundoparcial.ViewController" spacing="10" style="-fx-padding: 20;">
+    
+    <Label text="Sistema de Ventas - Tienda" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    
+    <Label text="Productos Disponibles:" style="-fx-font-weight: bold;"/>
+    <TableView fx:id="tablaProductos" prefHeight="250">
+        <columns>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="200"/>
+            <TableColumn fx:id="colPrecio" text="Precio" prefWidth="100"/>
+            <TableColumn fx:id="colStock" text="Stock" prefWidth="100"/>
+        </columns>
+    </TableView>
+    
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Cantidad:"/>
+        <TextField fx:id="txtCantidad" prefWidth="80" promptText="0"/>
+        <Button fx:id="btnAgregar" text="Agregar al Carrito" onAction="#agregarAlCarrito"/>
+    </HBox>
+    
+    <Label fx:id="lblMensaje" style="-fx-text-fill: red; -fx-font-weight: bold;"/>
+    
+    <Label text="Carrito de Compras:" style="-fx-font-weight: bold;"/>
+    <ListView fx:id="listaCarrito" prefHeight="150"/>
+    
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="btnConfirmar" text="Confirmar Compra" onAction="#confirmarCompra" style="-fx-font-size: 14px;"/>
+    </HBox>
+    
+</VBox>
